@@ -1,0 +1,25 @@
+{
+    "name": "wanted-discord",
+    "version": "0.1.0",
+    "main": "",
+    "scripts": {
+        "start:server": "npm start -w server",
+        "start:client": "npm start -w client",
+        "build:prisma": "npx prisma generate",
+        "release": "npx standard-version --release-as ",
+        "cloudflared": "npx cloudflared tunnel run --token "
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://gitea.cor.bz/corbz/wanted-discord.git"
+    },
+    "author": "corbz",
+    "license": "CC0-1.0",
+    "description": "",
+    "dependencies": {
+        "prisma": "^6.19.1"
+    },
+    "workspaces": [
+        "apps/*"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "frames": {
+        "mode_classic__rest": {
+            "frame": { "x": 0, "y": 0, "w": 122, "h": 30 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 122, "h": 30 },
+            "sourceSize": { "w": 122, "h": 30 }
+        },
+        "mode_classic__pressed": {
+            "frame": { "x": 122, "y": 0, "w": 122, "h": 30 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 122, "h": 30 },
+            "sourceSize": { "w": 122, "h": 30 }
+        },
+        "mode_findluigi__rest": {
+            "frame": { "x": 0, "y": 30, "w": 122, "h": 30 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 122, "h": 30 },
+            "sourceSize": { "w": 122, "h": 30 }
+        },
+        "mode_findluigi__pressed": {
+            "frame": { "x": 122, "y": 30, "w": 122, "h": 30 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 122, "h": 30 },
+            "sourceSize": { "w": 122, "h": 30 }
+        }
+    },
+    "meta": {
+        "image": "mode_buttons.png",
+        "scale": 1,
+        "size": { "w": 244, "h": 60 }
+    }
+}

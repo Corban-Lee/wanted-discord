@@ -1,0 +1,40 @@
+networks:
+  wanted-network:
+    driver: bridge
+
+
+services:
+
+  wanted-server:
+    build:
+      context: ..
+      dockerfile: apps/server/Dockerfile
+    container_name: wanted-discord-server
+    environment:
+      NODE_ENV: ${NODE_ENV}
+      PORT: ${SERVER_PORT}
+      JWT_SECRET: ${JWT_SECRET}
+      DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
+      DISCORD_CLIENT_SECRET: ${DISCORD_CLIENT_SECRET}
+    ports:
+      - "${SERVER_PORT}:${SERVER_PORT}"
+    restart: unless-stopped
+
+  wanted-client:
+    build:
+      context: ..
+      dockerfile: apps/client/Dockerfile
+    container_name: wanted-discord-client
+    environment:
+      CLIENT_HOST: localhost
+      CLIENT_PORT: ${CLIENT_PORT}
+      SERVER_HOST: wanted-discord-server
+      SERVER_PORT: ${SERVER_PORT}
+      VITE_DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
+      NODE_ENV: ${NODE_ENV}
+
+    ports:
+      - "${CLIENT_PORT}:${CLIENT_PORT}"
+    depends_on:
+      - wanted-server
+    restart: unless-stopped

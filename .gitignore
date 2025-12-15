@@ -1,0 +1,11 @@
+.env
+
+node_modules/
+
+logs/
+*.log
+
+generated/
+dist/
+
+.notes

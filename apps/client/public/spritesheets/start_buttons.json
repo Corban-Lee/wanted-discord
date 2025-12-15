@@ -1,0 +1,19 @@
+{
+    "frames": {
+        "start__rest": {
+            "frame": { "x": 0, "y": 0, "w": 195, "h": 45 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 195, "h": 45 },
+            "sourceSize": { "w": 195, "h": 45 }
+        },
+        "start__pressed": {
+            "frame": { "x": 195, "y": 0, "w": 195, "h": 45 },
+            "spriteSourceSize": { "x": 0, "y": 0, "w": 195, "h": 45 },
+            "sourceSize": { "w": 195, "h": 45 }
+        }
+    },
+    "meta": {
+        "image": "start_buttons.png",
+        "scale": 1,
+        "size": { "w": 390, "h": 45 }
+    }
+}

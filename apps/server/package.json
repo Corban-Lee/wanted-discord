@@ -1,0 +1,32 @@
+{
+  "private": true,
+  "name": "server",
+  "version": "0.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx watch src/main.ts",
+    "build": "npm run clean && tsc",
+    "clean": "npx rimraf dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "corbz",
+  "license": "CC0-1.0",
+  "description": "",
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "rimraf": "^6.1.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@colyseus/auth": "^0.16.6",
+    "@colyseus/command": "^0.3.2",
+    "@colyseus/monitor": "^0.16.7",
+    "@colyseus/playground": "^0.16.4",
+    "@colyseus/tools": "^0.16.14",
+    "chalk": "^5.6.2",
+    "colyseus": "^0.16.5",
+    "express": "^5.1.0",
+    "winston": "^3.19.0"
+  }
+}
